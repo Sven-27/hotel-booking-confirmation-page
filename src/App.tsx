@@ -17,7 +17,7 @@ export default function App(): React.JSX.Element {
 
       {/* 1. Mobile Global Trigger Top Header Bar */}
       {/* Hidden completely on medium tablet/desktop screens (md:hidden) */}
-      <div className="lg:hidden absolute top-0 left-0 right-0 h-[74px] bg-[#FDFBF7] border-b border-neutral-200/50 px-4 flex items-center justify-between z-40 px-5">
+      <div className="lg:hidden absolute top-0 left-0 right-0 h-[74px] bg-[#FDFBF7] border-b border-neutral-200/50  flex items-center justify-between z-40 px-5">
          <img
             className="w-[105px]  object-contain select-none pointer-events-none"
             src={sunLogoUrl} // CHANGED: Replaced static text string with resolved URL module

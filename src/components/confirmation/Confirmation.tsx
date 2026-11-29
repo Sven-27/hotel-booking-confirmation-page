@@ -5,7 +5,7 @@ import WelcomeCard from './WelcomeCard';
 
 const Confirmation: React.FC = () => {
   return (
-    <div className="pt-[20px] px-[16px] xl:px-[var(--spacing-40)] xl:pt-[var(--spacing-32)] mt-[48px] lg:mt-0">
+    <div className="pt-[20px] px-[16px] xl:px-[var(--spacing-40)] xl:pt-[var(--spacing-32)] mt-[48px] md:mt-[64px] lg:mt-0">
       <ConfirmationHeader />
       <div className="sun flex flex-col-reverse items-center md:flex-row md:justify-center group relative lg:z-[20]">
         <ReceiptCard />
