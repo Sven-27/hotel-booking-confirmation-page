@@ -140,7 +140,7 @@
  }
 
  .card{
-  @apply w-[327px] sm:w-[340px] xl:w-[400px] h-[420px] shadow-xl p-20 rounded-xl;
+  @apply w-[327px] sm:w-[340px] xl:w-[400px] h-[410px] shadow-xl p-20 rounded-xl;
  }
 
 }

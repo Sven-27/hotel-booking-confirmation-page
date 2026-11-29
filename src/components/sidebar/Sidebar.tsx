@@ -24,7 +24,7 @@ export default function Sidebar({ isMobileOpen, onClose }: SidebarProps): React.
       {isMobileOpen && (
         <div
           onClick={onClose}
-          className="fixed inset-0 bg-neutral-900/30 backdrop-blur-xs z-40 lg:hidden animate-fade-in"
+          className="fixed inset-0 bg-neutral-900/80 backdrop-grayscale-xs z-40 lg:hidden animate-fade-in"
         />
       )}
 
@@ -33,8 +33,8 @@ export default function Sidebar({ isMobileOpen, onClose }: SidebarProps): React.
         className={`
                   w-[320px] sm:w-[384px] xl:w-[260px] bg-neutral-200 border-r border-neutral-200/50 flex flex-col min-h-screen shrink-0
          fixed inset-y-0 left-0 z-50 transform transition-transform duration-300 ease-in-out px-[16px] py-[20px]
-         md:relative md:transform-none md:z-auto
-          ${isMobileOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'}
+         lg:relative lg:transform-none lg:z-auto
+          ${isMobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}
         `}
       >
         {/* Pass down close functionality handler token directly to header button click layer */}

@@ -19,7 +19,7 @@ export default function SidebarHeader({ onClose }: SidebarHeaderProps): React.JS
                 {/* Sun Icon */}
                 <div>
                     <img
-                        className="w-[106.92] h-[42] object-contain select-none pointer-events-none"
+                        className="w-[105px] object-contain select-none pointer-events-none"
                         src={sunLogoUrl} // CHANGED: Replaced static text string with resolved URL module
                         alt="icon of a sun"
                     />
