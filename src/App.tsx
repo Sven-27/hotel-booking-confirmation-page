@@ -4,6 +4,7 @@ import Confirmation from './components/confirmation/Confirmation'; // Added brac
 import Bottomcards from './components/Bottomcards';
 import Sidebar from './components/sidebar/Sidebar'; // Removed the .tsx extension!
 import { Menu } from 'lucide-react'; // Clean hamburger line icon package
+import sunLogoUrl from './assets/images/logo.svg';
 
 
 export default function App(): React.JSX.Element {
@@ -16,8 +17,12 @@ export default function App(): React.JSX.Element {
 
       {/* 1. Mobile Global Trigger Top Header Bar */}
       {/* Hidden completely on medium tablet/desktop screens (md:hidden) */}
-      <div className="md:hidden fixed top-0 left-0 right-0 h-14 bg-[#FDFBF7] border-b border-neutral-200/50 px-4 flex items-center justify-between z-40">
-        <span className="font-serif italic text-[#D35A3A] font-semibold text-lg">Maison Soleil</span>
+      <div className="lg:hidden absolute top-0 left-0 right-0 h-[74px] bg-[#FDFBF7] border-b border-neutral-200/50 px-4 flex items-center justify-between z-40 px-5">
+         <img
+            className="w-[105px]  object-contain select-none pointer-events-none"
+            src={sunLogoUrl} // CHANGED: Replaced static text string with resolved URL module
+            alt="icon of a sun"
+          />
         <button
           type="button"
           onClick={() => setIsMobileOpen(true)}
