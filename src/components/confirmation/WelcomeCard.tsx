@@ -13,11 +13,11 @@ const WelcomeCard: React.FC = () => {
           A note from your host,<br/> 
           <span className="text-preset-1-italic text-sun-50">Margaux.</span>
         </h2>
-        <p className="text-preset-5-medium text-sun-50 pt-24">
+        <p className="text-preset-5-normal text-sun-50 pt-24">
           We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
         </p>
       </section>
-      <div className="flex flex-col justify-end h-[100px] xl:h-[125px]">
+      <div className="flex flex-col justify-end h-[130px] md:h-[140px]">
         <small className="text-preset-10 uppercase text-sun-50">Room</small>
         <p className="text-preset-4 text-sun-50">La Garrigue</p>
       </div>

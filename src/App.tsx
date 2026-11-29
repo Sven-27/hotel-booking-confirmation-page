@@ -12,7 +12,7 @@ export default function App(): React.JSX.Element {
   const [isMobileOpen, setIsMobileOpen] = useState<boolean>(false);
 
   return (
-    <div className="flex flex-row min-h-screen w-screen bg-white overflow-x-hidden text-neutral-900">
+    <div className="flex flex-row bg-white text-neutral-900">
 
       {/* 1. Mobile Global Trigger Top Header Bar */}
       {/* Hidden completely on medium tablet/desktop screens (md:hidden) */}
