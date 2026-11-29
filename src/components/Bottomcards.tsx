@@ -9,7 +9,7 @@ function Bottomcards() {
   return (
     <section
       aria-label="Information cards"
-      className="mx-auto grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))] gap-24 px-24 mt-80"
+      className="max-w-[1146px] mx-auto grid w-full grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))] gap-24 px-24 mt-80 mb-40"
     >
       <article className="min-w-0 rounded-2xl border border-slate-200 bg-neutral-50 py-20 px-24 shadow-sm">
         <div id="card1" className="bg-neutral-50" >
@@ -78,7 +78,7 @@ function Bottomcards() {
                  <div className="text-neutral-600 uppercase text-preset-8">Network</div>
                  <div className="text-neutral-900 text-preset-7">Le Soleil · Guest</div>
               </div>
-              <div id="pw-below" className="mt-2 p-10 flex flex-row justify-between items-center bg-neutral-200 rounded-lg h-40">
+              <div id="pw-below" className="mt-4 p-10 flex flex-row justify-between items-center bg-neutral-200 rounded-lg h-40">
                 <div className="text-neutral-600 uppercase text-preset-8">Password</div>
                 <div className="flex flex-row justify-between items-center">
                   <div className="text-neutral-900 text-preset-7">soleil-2026</div>
