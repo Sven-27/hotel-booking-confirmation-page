@@ -78,7 +78,7 @@ function Bottomcards() {
                  <div className="text-neutral-600 uppercase text-preset-8">Network</div>
                  <div className="text-neutral-900 text-preset-7">Le Soleil · Guest</div>
               </div>
-              <div id="pw-below" className="mt-2 p-10 flex flex-row justify-between items-center bg-neutral-200 rounded-lg h-[32px]">
+              <div id="pw-below" className="mt-4 p-10 flex flex-row justify-between items-center bg-neutral-200 rounded-lg h-[32px]">
                 <div className="text-neutral-600 uppercase text-preset-8">Password</div>
                 <div className="flex flex-row justify-between items-center">
                   <div className="text-neutral-900 text-preset-7">soleil-2026</div>
